@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-29T07:45:02-0600",
- "seq": 1084,
- "payload_hash": "e0e3fa828ebc4b6a7d3c2b96525b767937de582eb12f562e48b4e01e9a863a4f",
+ "ts": "2026-11-29T07:50:02-0600",
+ "seq": 1085,
+ "payload_hash": "869e282b1eb0d58fba68577b85e7220a2a974eb3b9ee068c3411f4d5aa27eaad",
  "files": [
   "horror_status.json",
   "msi_events.jsonl",
@@ -13,11 +13,11 @@
  ],
  "sizes": {
   "msi_heartbeat_buffer.json": 1041,
-  "msi_supervisor_events_buffer.jsonl": 106777,
-  "msi_runtime_events.jsonl": 132667,
-  "msi_events.jsonl": 162456,
+  "msi_supervisor_events_buffer.jsonl": 107323,
+  "msi_runtime_events.jsonl": 133213,
+  "msi_events.jsonl": 163002,
   "playbook_msi.json": 224057,
-  "status_msi.json": 1092,
+  "status_msi.json": 1091,
   "horror_status.json": 489
  },
  "branch": "msi-inbox",
