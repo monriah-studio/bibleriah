@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-29T22:00:01-0600",
- "seq": 1255,
- "payload_hash": "be56d02d12fcf0ec385ab014ea7e7872a695afa41b4f2c6fc88c27cf869dff8e",
+ "ts": "2026-11-29T22:05:01-0600",
+ "seq": 1256,
+ "payload_hash": "87a57aa24390f07cf3eacf4eeb4ebdc8bdd62820d7c1d8abc0b4d97701dabf2a",
  "files": [
   "horror_status.json",
   "msi_events.jsonl",
